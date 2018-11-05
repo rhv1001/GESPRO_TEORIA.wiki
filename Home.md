@@ -1,7 +1,7 @@
 Somos el equipo de trabajo <C> de la Universidad de Burgos del Grado de Ingeniería Informática
 
-** añadir foto del grupo ** ** Aleix Rodriguez Silanes (Jefe de grupo) @ars1004 **
-
+** añadir foto del grupo ** Aleix Rodriguez Silanes (Jefe de grupo) @ars1004
+                            Sergio Santamaría Riocerezo @ssr1002
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
 Nuestras principales fuentes bibliográficas son:
