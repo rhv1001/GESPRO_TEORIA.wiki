@@ -1,4 +1,4 @@
-Somos el equipo de trabajo <C> de la Universidad de Burgos del Grado de Ingeniería Informática
+Somos el **equipo de trabajo C** de la Universidad de Burgos del Grado de Ingeniería Informática
 
 ** añadir foto del grupo **
 *  `Aleix Rodriguez Silanes (Jefe de grupo) @ars1004`
