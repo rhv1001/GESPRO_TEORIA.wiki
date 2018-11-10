@@ -4,8 +4,8 @@ No superar 300 palabras
 
 # Glosario de términos
 
-* Ciclo de vida secuencial:
-* Vanguardia tecnológica:
+* Ciclo de vida secuencial
+* Vanguardia tecnológica
 
 De 8 a 15 términos
 
