@@ -4,7 +4,7 @@ No superar 300 palabras
 
 # Glosario de términos
 
-* [Ciclo de vida secuencial](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-terminos)
+* [Ciclo de vida secuencial](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ciclo-de-vida-secuencial)
 * Vanguardia tecnológica
 
 De 8 a 15 términos
