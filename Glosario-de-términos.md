@@ -1,7 +1,5 @@
 Lista de todos los términos definidos de la Wiki en orden alfabético
 
-<form><input type="text" name="search" value="" id="id_search" placeholder="Busqueda" autofocus /></form>
-
 ## **Ciclo de vida secuencial**
 Es el método básico usado en el desarrollo software, cada una de las etapas deben ser independientes entre sí, es decir, no debe haber retroalimentación entre ellas, aunque si puede admitirse cierta retroalimentación correctiva. Esto reduce los errores durante la codificación y la necesidad de requerir información del cliente o del usuario. 
 ### **Las fases habituales de este modelo son:**
