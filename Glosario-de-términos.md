@@ -1,6 +1,6 @@
 Lista de todos los términos definidos de la Wiki en orden alfabético
 
-## **Ciclo de vida secuencial**
+# **Ciclo de vida secuencial**
 Es el método básico usado en el desarrollo software, cada una de las etapas deben ser independientes entre sí, es decir, no debe haber retroalimentación entre ellas, aunque si puede admitirse cierta retroalimentación correctiva. Esto reduce los errores durante la codificación y la necesidad de requerir información del cliente o del usuario. 
 ### **Las fases habituales de este modelo son:**
 1. **Análisis de requisitos:** En esta fase se analizan las necesidades de los usuarios finales del software y los objetivos que este debe cumplir.
@@ -16,6 +16,6 @@ Facilita la gestión del desarrollo del proyecto.
 Asume que los requerimientos y especificaciones están definidos correctamente.
 Al aplicar el modelo a proyectos reales, es muy raro que los proyectos sigan el flujo secuencial, causando al momento de hacer cambios al proyecto, confusiones en el equipo de trabajo que actúa y costes adicionales.
 
-## **Vanguardia tecnológica**
+# **Vanguardia tecnológica**
 Es aquella tecnología que supone algo innovador respecto a los productos ya existentes. Dada su naturaleza, no se tiene una referencia fiable en el mercado, lo que provoca que la idea inicial no siempre sea exacta al producto final y sea necesario ir modificando el proyecto a lo largo del desarrollo, utilizando información obtenida del cliente y/o usuario final. Debido a esto es habitual que los proyectos de esta naturaleza no se guíen por un ciclo de vida secuencial y sea necesario un método de desarrollo distinto para obtener el mejor producto posible en el menor tiempo con el menor coste.
 Los métodos ágiles son especialmente útiles para este tipo de tecnología donde el mercado aun no se encuentra establecido y el producto que satisfazca las necesidades de los clientes primero suele quedarse con la mayor parte del mercado.
