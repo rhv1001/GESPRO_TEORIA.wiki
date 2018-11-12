@@ -1,6 +1,6 @@
 Lista de todos los términos definidos de la Wiki en orden alfabético
 
-# **Ciclo de vida secuencial**
+## **Ciclo de vida secuencial**
 Es el método básico usado en el desarrollo software, cada una de las etapas deben ser independientes entre sí, es decir, no debe haber retroalimentación entre ellas, aunque si puede admitirse cierta retroalimentación correctiva. Esto reduce los errores durante la codificación y la necesidad de requerir información del cliente o del usuario. 
 ### **Las fases habituales de este modelo son:**
 1. **Análisis de requisitos:** En esta fase se analizan las necesidades de los usuarios finales del software y los objetivos que este debe cumplir.
@@ -15,10 +15,12 @@ Facilita la gestión del desarrollo del proyecto.
 ### **Desventajas:**
 Asume que los requerimientos y especificaciones están definidos correctamente.
 Al aplicar el modelo a proyectos reales, es muy raro que los proyectos sigan el flujo secuencial, causando al momento de hacer cambios al proyecto, confusiones en el equipo de trabajo que actúa y costes adicionales.
-# **Crisis del software**
+## **Crisis del software**
 Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
 Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
-
-# **Vanguardia tecnológica**
+## **Ingeniería del Software**
+Termino definido en 1968, en la conferencia de la NATO de 1968.
+Es una disciplina que va a englobar un conjunto de métodos, herramientas y técnicas utilizadas en el desarrollo del software. Para ello, va a aplicar un enfoque sistemático al desarrollo y mantenimiento de este software.
+## **Vanguardia tecnológica**
 Es aquella tecnología que supone algo innovador respecto a los productos ya existentes. Dada su naturaleza, no se tiene una referencia fiable en el mercado, lo que provoca que la idea inicial no siempre sea exacta al producto final y sea necesario ir modificando el proyecto a lo largo del desarrollo, utilizando información obtenida del cliente y/o usuario final. Debido a esto es habitual que los proyectos de esta naturaleza no se guíen por un ciclo de vida secuencial y sea necesario un método de desarrollo distinto para obtener el mejor producto posible en el menor tiempo con el menor coste.
 Los métodos ágiles son especialmente útiles para este tipo de tecnología donde el mercado aun no se encuentra establecido y el producto que satisfazca las necesidades de los clientes primero suele quedarse con la mayor parte del mercado.
