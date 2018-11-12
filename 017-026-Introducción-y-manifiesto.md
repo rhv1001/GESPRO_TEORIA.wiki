@@ -7,9 +7,7 @@ No superar 300 palabras
 
 (De 8 a 15 términos)
 
-## Crisis del software
-Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
-Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
+--crisis del software
 
 ## Ingeniería del Software
 Termino definido en 1968, en la conferencia de la NATO de 1968.
