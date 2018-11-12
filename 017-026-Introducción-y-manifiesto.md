@@ -7,9 +7,9 @@ No superar 300 palabras
 
 (De 8 a 15 términos)
 
---[crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
+- [Crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
 
---[ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
+- [Ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
 
 
 ## SWEBOK
