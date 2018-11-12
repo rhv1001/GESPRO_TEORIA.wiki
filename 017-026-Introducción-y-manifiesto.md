@@ -12,11 +12,11 @@ No superar 300 palabras
 - [Ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
 
 
-## SWEBOK
-## Cuestión de proyectos predicativa
-## Manifiesto ágil
-## Producción basada en procesos
-## Factores de producción
+- SWEBOK
+- Cuestión de proyectos predicativa
+- Manifiesto ágil
+- Producción basada en procesos
+- Factores de producción
 
 
 # Diagrama conceptual
