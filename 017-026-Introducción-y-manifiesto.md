@@ -7,16 +7,13 @@ No superar 300 palabras
 
 (De 8 a 15 términos)
 
-- [Crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
-
-- [Ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
-
-
-- SWEBOK
-- Cuestión de proyectos predicativa
-- Manifiesto ágil
-- Producción basada en procesos
-- Factores de producción
+* [Crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
+* [Ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
+* SWEBOK
+* Cuestión de proyectos predicativa
+* Manifiesto ágil
+* Producción basada en procesos
+* Factores de producción
 
 
 # Diagrama conceptual
