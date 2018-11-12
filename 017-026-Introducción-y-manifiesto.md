@@ -7,7 +7,7 @@ No superar 300 palabras
 
 (De 8 a 15 términos)
 
---crisis del software
+--[crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
 
 ## Ingeniería del Software
 Termino definido en 1968, en la conferencia de la NATO de 1968.
