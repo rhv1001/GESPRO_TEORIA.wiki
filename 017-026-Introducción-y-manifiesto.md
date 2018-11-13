@@ -1,10 +1,10 @@
 
 # Resumen de contenidos
-
+**Aleix**
 No superar 300 palabras
 
 # Glosario de términos
-
+**Sergio y Alejandro**
 (De 8 a 15 términos)
 
 * [Crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
@@ -17,9 +17,9 @@ No superar 300 palabras
 
 
 # Diagrama conceptual
-
+**Sergio y Alejandro**
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
 # Preguntas de comprensión
-
+**Aleix**
 Añade 1 a 5 preguntas de texto abierto
