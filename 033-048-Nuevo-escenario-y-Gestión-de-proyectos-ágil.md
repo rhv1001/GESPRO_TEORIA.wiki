@@ -20,4 +20,4 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 # Preguntas de comprensión
 
 Añade 1 a 5 preguntas de texto abierto
-**Gonzalo **
+**Gonzalo** (Engonza)
