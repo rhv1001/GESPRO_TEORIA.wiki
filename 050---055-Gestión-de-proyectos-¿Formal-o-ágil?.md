@@ -3,14 +3,14 @@ No superar 300 palabras
 
 # Glosario de términos
 
-* [Universalidad]()
-* [Carácter Predictivo]()
-* [Prioridad del Negocio]()
-* [Estabilidad de los requisitos]()
-* [Rigidez del producto]()
-* [Coste prototipado]()
-* [Criticidad del sistema]()
-* [Entorno de desarrollo]()
+* [Universalidad](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#universalidad)
+* [Carácter Predictivo](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#carácter-predictivo)
+* [Prioridad del Negocio](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#prioridad-del-negocio)
+* [Estabilidad de los requisitos](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#estabilidad-de-los-requisitos)
+* [Rigidez del producto](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#rigidez-del-producto)
+* [Coste prototipado](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#coste-prototipado)
+* [Criticidad del sistema](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#criticidad-del-sistema)
+* [Entorno de desarrollo](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#entorno-de-desarrollo)
 
 
 # Diagrama conceptual
