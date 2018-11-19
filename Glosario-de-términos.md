@@ -29,9 +29,6 @@ Es valorar el impacto global que tendrá el proyecto si no se termina de realiza
 Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
 Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
 
-## **Cuestión de proyectos predicativa**
-
-
 ## **Estabilidad de los requisitos**
 Dependerán de la planificación que se tengan de producto final
 
@@ -40,6 +37,9 @@ Se refiere al entorno de desarrollo basado en un proceso adecuado para la gesti�
 
 ## **Factores de producción**
 Los factores de producción son los bienes o servicios que se utilizan para producir otros bienes o servicios. Existen cuatro tipos de factores de producción: **tierra** (recursos naturales que pueden ser utilizados en el proceso productivo), **trabajo** (horas de tiempo que las personas dedican a la producción), **capital** (bienes durables que son utilizados para fabricar otros bienes o servicios) y **tecnología** (conjunto de conocimientos y técnicas que permiten a las personas solucionar problemas.
+
+## **Gestión de proyectos predictiva**
+Disciplina que trata de la planificación, organización, seguimiento y control de los aspectos de un proyecto para alcanzar los objetivos del mismo de forma segura satisfaciendo las especificaciones definidas de plazo y coste. Se basa en la planificación, el seguimiento y el control. 
 
 ## **Ingeniería del Software**
 Termino definido en 1968, en la conferencia de la NATO de 1968.
