@@ -21,6 +21,13 @@ Este termino se refiere a los problemas que surgían con el desarrollo de sistem
 ## **Ingeniería del Software**
 Termino definido en 1968, en la conferencia de la NATO de 1968.
 Es una disciplina que va a englobar un conjunto de métodos, herramientas y técnicas utilizadas en el desarrollo del software. Para ello, va a aplicar un enfoque sistemático al desarrollo y mantenimiento de este software.
+
+## **SWEBOK**
+Software Engineering Body of Knowledge (SWEBOK)
+Documento creado por "Software Engineering Coordinating Committee". Es la guía que define el área de conocimiento que comprende la ingeniería del software.
+Actualmente se utiliza la ultima version, SWEBOK V3. Se puede conseguir una copia a traves de la [IEEE Computer Society](https://www.computer.org/web/swebok/v3)
+
+
 ## **Vanguardia tecnológica**
 Es aquella tecnología que supone algo innovador respecto a los productos ya existentes. Dada su naturaleza, no se tiene una referencia fiable en el mercado, lo que provoca que la idea inicial no siempre sea exacta al producto final y sea necesario ir modificando el proyecto a lo largo del desarrollo, utilizando información obtenida del cliente y/o usuario final. Debido a esto es habitual que los proyectos de esta naturaleza no se guíen por un ciclo de vida secuencial y sea necesario un método de desarrollo distinto para obtener el mejor producto posible en el menor tiempo con el menor coste.
 Los métodos ágiles son especialmente útiles para este tipo de tecnología donde el mercado aun no se encuentra establecido y el producto que satisfazca las necesidades de los clientes primero suele quedarse con la mayor parte del mercado.
