@@ -1,5 +1,8 @@
 Lista de todos los términos definidos de la Wiki en orden alfabético
 
+## **Carácter Predictivo**
+Es la característica de elaborar un plan de desarrollo intuyendo un producto previsto a partir del cual se calcularán los costes, fechas, tareas, etc.
+
 ## **Ciclo de vida secuencial**
 Es el método básico usado en el desarrollo software, cada una de las etapas deben ser independientes entre sí, es decir, no debe haber retroalimentación entre ellas, aunque si puede admitirse cierta retroalimentación correctiva. Esto reduce los errores durante la codificación y la necesidad de requerir información del cliente o del usuario. 
 ### **Las fases habituales de este modelo son:**
@@ -16,12 +19,24 @@ Facilita la gestión del desarrollo del proyecto.
 Asume que los requerimientos y especificaciones están definidos correctamente.
 Al aplicar el modelo a proyectos reales, es muy raro que los proyectos sigan el flujo secuencial, causando al momento de hacer cambios al proyecto, confusiones en el equipo de trabajo que actúa y costes adicionales.
 
+## **Coste prototipado**
+El prototipado es muy importante, debido a que es una forma de ver lo que estas realizando y su evolución. Se puede hacer, cuando se sabe con detalle el resultado final sin necesidad de hacer pruebas o cuando es un trabajo amplio y vas realizando prototipos poco a poco.
+
+## **Criticidad del sistema**
+Es valorar el impacto global que tendrá el proyecto si no se termina de realizar. Cultura organizativa: dependerá del contexto social y ambiental que haya para no ser excesivamente normalizados y jerarquizados.
+
 ## **Cuestión de proyectos predicativa**
 
 
 ## **Crisis del software**
 Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
 Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
+
+## **Estabilidad de los requisitos**
+Dependerán de la planificación que se tengan de producto final
+
+## **Entorno de desarrollo**
+Se refiere al entorno de desarrollo basado en un proceso adecuado para la gestión predictiva y desarrollo basados en las personas para modelos de gestión ágil.
 
 ## **Factores de producción**
 Los factores de producción son los bienes o servicios que se utilizan para producir otros bienes o servicios. Existen cuatro tipos de factores de producción: **tierra** (recursos naturales que pueden ser utilizados en el proceso productivo), **trabajo** (horas de tiempo que las personas dedican a la producción), **capital** (bienes durables que son utilizados para fabricar otros bienes o servicios) y **tecnología** (conjunto de conocimientos y técnicas que permiten a las personas solucionar problemas.
@@ -33,14 +48,23 @@ Es una disciplina que va a englobar un conjunto de métodos, herramientas y téc
 ## **Manifiesto ágil**
 El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecisiete críticos de los modelos de mejora del desarrollo de software basados en procesos, convocados por Kent Beck, se reunieron en Utah para tratar sobre técnicas y procesos para desarrollar software. Se acuñó el término “Métodos Ágiles” para definir a los métodos que estaban surgiendo como alternativa a las metodologías formales a las que consideraban “pesadas” y rígidas por su carácter normativo y fuerte dependencia de planificaciones detalladas previas al desarrollo.
 
+## **Prioridad del Negocio**
+Es el aspecto mas importante que se debe de considerar, dependiendo del tipo de proyecto serán diferentes.
+
 ## **Producción basada en procesos**
 La producción basada en procesos posibilita la realización de un análisis para el perfeccionamiento de estas actividades y la mejora de la competitividad.
+
+## **Rigidez del producto**
+Dependiendo del tipo de proyecto, el orden de realización será mas rígido o menos rígido.
 
 ## **SWEBOK**
 Software Engineering Body of Knowledge (SWEBOK)
 Documento creado por "Software Engineering Coordinating Committee". Es la guía que define el área de conocimiento que comprende la ingeniería del software.
 Actualmente se utiliza la ultima version, SWEBOK V3. Se puede conseguir una copia a traves de la [IEEE Computer Society](https://www.computer.org/web/swebok/v3)
 
+
+## **Universalidad**
+Característica en la que todos los proyectos tienen un esqueleto con patrones comunes que se podrán utilizar en cualquier tipo de proyecto
 
 ## **Vanguardia tecnológica**
 Es aquella tecnología que supone algo innovador respecto a los productos ya existentes. Dada su naturaleza, no se tiene una referencia fiable en el mercado, lo que provoca que la idea inicial no siempre sea exacta al producto final y sea necesario ir modificando el proyecto a lo largo del desarrollo, utilizando información obtenida del cliente y/o usuario final. Debido a esto es habitual que los proyectos de esta naturaleza no se guíen por un ciclo de vida secuencial y sea necesario un método de desarrollo distinto para obtener el mejor producto posible en el menor tiempo con el menor coste.
