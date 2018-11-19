@@ -13,7 +13,7 @@ Somos el **equipo de trabajo C** de la Universidad de Burgos del Grado de Ingeni
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
 
-<dt>Nuestras principales fuentes bibliográficas son:</dt>
+<b>Nuestras principales fuentes bibliográficas son:</b>
 
 
 * [LIBRO: SCRUM Manager gestión de proyectos](https://www.safecreative.org/work/0910244743710-scrum-manager-proyectos)
