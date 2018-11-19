@@ -13,7 +13,7 @@ No superar 300 palabras
 * Cuestión de proyectos predicativa
 * [Manifiesto ágil](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#manifiesto-%C3%A1gil)
 * Producción basada en procesos
-* [Factores de producción](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#factores-de-producci%C3%B8n)
+* [Factores de producción](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#factores-de-producci%C3%B3n)
 
 
 # Diagrama conceptual
