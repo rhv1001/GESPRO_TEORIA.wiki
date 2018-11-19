@@ -15,6 +15,10 @@ Facilita la gestión del desarrollo del proyecto.
 ### **Desventajas:**
 Asume que los requerimientos y especificaciones están definidos correctamente.
 Al aplicar el modelo a proyectos reales, es muy raro que los proyectos sigan el flujo secuencial, causando al momento de hacer cambios al proyecto, confusiones en el equipo de trabajo que actúa y costes adicionales.
+
+## **Cuestión de proyectos predicativa**
+
+
 ## **Crisis del software**
 Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
 Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
