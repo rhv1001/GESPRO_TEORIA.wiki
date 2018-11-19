@@ -39,3 +39,7 @@ El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecis
 
 ## **Producción basada en procesos**
 La producción basada en procesos posibilita la realización de un análisis para el perfeccionamiento de estas actividades y la mejora de la competitividad.
+
+
+## **Factores de producción**
+Los factores de producción son los bienes o servicios que se utilizan para producir otros bienes o servicios. Existen cuatro tipos de factores de producción: **tierra** (recursos naturales que pueden ser utilizados en el proceso productivo), **trabajo** (horas de tiempo que las personas dedican a la producción), **capital** (bienes durables que son utilizados para fabricar otros bienes o servicios) y **tecnología** (conjunto de conocimientos y técnicas que permiten a las personas solucionar problemas.
