@@ -18,9 +18,19 @@ Al aplicar el modelo a proyectos reales, es muy raro que los proyectos sigan el 
 ## **Crisis del software**
 Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
 Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
+
+## **Factores de producción**
+Los factores de producción son los bienes o servicios que se utilizan para producir otros bienes o servicios. Existen cuatro tipos de factores de producción: **tierra** (recursos naturales que pueden ser utilizados en el proceso productivo), **trabajo** (horas de tiempo que las personas dedican a la producción), **capital** (bienes durables que son utilizados para fabricar otros bienes o servicios) y **tecnología** (conjunto de conocimientos y técnicas que permiten a las personas solucionar problemas.
+
 ## **Ingeniería del Software**
 Termino definido en 1968, en la conferencia de la NATO de 1968.
 Es una disciplina que va a englobar un conjunto de métodos, herramientas y técnicas utilizadas en el desarrollo del software. Para ello, va a aplicar un enfoque sistemático al desarrollo y mantenimiento de este software.
+
+## **Manifiesto ágil**
+El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecisiete críticos de los modelos de mejora del desarrollo de software basados en procesos, convocados por Kent Beck, se reunieron en Utah para tratar sobre técnicas y procesos para desarrollar software. Se acuñó el término “Métodos Ágiles” para definir a los métodos que estaban surgiendo como alternativa a las metodologías formales a las que consideraban “pesadas” y rígidas por su carácter normativo y fuerte dependencia de planificaciones detalladas previas al desarrollo.
+
+## **Producción basada en procesos**
+La producción basada en procesos posibilita la realización de un análisis para el perfeccionamiento de estas actividades y la mejora de la competitividad.
 
 ## **SWEBOK**
 Software Engineering Body of Knowledge (SWEBOK)
@@ -31,15 +41,3 @@ Actualmente se utiliza la ultima version, SWEBOK V3. Se puede conseguir una copi
 ## **Vanguardia tecnológica**
 Es aquella tecnología que supone algo innovador respecto a los productos ya existentes. Dada su naturaleza, no se tiene una referencia fiable en el mercado, lo que provoca que la idea inicial no siempre sea exacta al producto final y sea necesario ir modificando el proyecto a lo largo del desarrollo, utilizando información obtenida del cliente y/o usuario final. Debido a esto es habitual que los proyectos de esta naturaleza no se guíen por un ciclo de vida secuencial y sea necesario un método de desarrollo distinto para obtener el mejor producto posible en el menor tiempo con el menor coste.
 Los métodos ágiles son especialmente útiles para este tipo de tecnología donde el mercado aun no se encuentra establecido y el producto que satisfazca las necesidades de los clientes primero suele quedarse con la mayor parte del mercado.
-
-
-## **Manifiesto ágil**
-El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecisiete críticos de los modelos de mejora del desarrollo de software basados en procesos, convocados por Kent Beck, se reunieron en Utah para tratar sobre técnicas y procesos para desarrollar software. Se acuñó el término “Métodos Ágiles” para definir a los métodos que estaban surgiendo como alternativa a las metodologías formales a las que consideraban “pesadas” y rígidas por su carácter normativo y fuerte dependencia de planificaciones detalladas previas al desarrollo.
-
-
-## **Producción basada en procesos**
-La producción basada en procesos posibilita la realización de un análisis para el perfeccionamiento de estas actividades y la mejora de la competitividad.
-
-
-## **Factores de producción**
-Los factores de producción son los bienes o servicios que se utilizan para producir otros bienes o servicios. Existen cuatro tipos de factores de producción: **tierra** (recursos naturales que pueden ser utilizados en el proceso productivo), **trabajo** (horas de tiempo que las personas dedican a la producción), **capital** (bienes durables que son utilizados para fabricar otros bienes o servicios) y **tecnología** (conjunto de conocimientos y técnicas que permiten a las personas solucionar problemas.
