@@ -31,3 +31,7 @@ Actualmente se utiliza la ultima version, SWEBOK V3. Se puede conseguir una copi
 ## **Vanguardia tecnológica**
 Es aquella tecnología que supone algo innovador respecto a los productos ya existentes. Dada su naturaleza, no se tiene una referencia fiable en el mercado, lo que provoca que la idea inicial no siempre sea exacta al producto final y sea necesario ir modificando el proyecto a lo largo del desarrollo, utilizando información obtenida del cliente y/o usuario final. Debido a esto es habitual que los proyectos de esta naturaleza no se guíen por un ciclo de vida secuencial y sea necesario un método de desarrollo distinto para obtener el mejor producto posible en el menor tiempo con el menor coste.
 Los métodos ágiles son especialmente útiles para este tipo de tecnología donde el mercado aun no se encuentra establecido y el producto que satisfazca las necesidades de los clientes primero suele quedarse con la mayor parte del mercado.
+
+
+## **Manifiesto ágil**
+El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecisiete críticos de los modelos de mejora del desarrollo de software basados en procesos, convocados por Kent Beck, se reunieron en Utah para tratar sobre técnicas y procesos para desarrollar software. Se acuñó el término “Métodos Ágiles” para definir a los métodos que estaban surgiendo como alternativa a las metodologías formales a las que consideraban “pesadas” y rígidas por su carácter normativo y fuerte dependencia de planificaciones detalladas previas al desarrollo.
