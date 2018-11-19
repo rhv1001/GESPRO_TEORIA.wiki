@@ -35,3 +35,7 @@ Los métodos ágiles son especialmente útiles para este tipo de tecnología don
 
 ## **Manifiesto ágil**
 El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecisiete críticos de los modelos de mejora del desarrollo de software basados en procesos, convocados por Kent Beck, se reunieron en Utah para tratar sobre técnicas y procesos para desarrollar software. Se acuñó el término “Métodos Ágiles” para definir a los métodos que estaban surgiendo como alternativa a las metodologías formales a las que consideraban “pesadas” y rígidas por su carácter normativo y fuerte dependencia de planificaciones detalladas previas al desarrollo.
+
+
+## **Producción basada en procesos**
+La producción basada en procesos posibilita la realización de un análisis para el perfeccionamiento de estas actividades y la mejora de la competitividad.
