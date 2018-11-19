@@ -9,7 +9,7 @@ No superar 300 palabras
 
 * [Crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
 * [Ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
-* SWEBOK
+* [SWEBOK](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#swebok)
 * Cuestión de proyectos predicativa
 * Manifiesto ágil
 * Producción basada en procesos
@@ -19,6 +19,8 @@ No superar 300 palabras
 # Diagrama conceptual
 **Sergio y Alejandro**
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+NOTAS:
+Ing del software -> SWEBOK
 
 # Preguntas de comprensión
 **Aleix**
