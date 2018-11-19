@@ -25,12 +25,12 @@ El prototipado es muy importante, debido a que es una forma de ver lo que estas 
 ## **Criticidad del sistema**
 Es valorar el impacto global que tendrá el proyecto si no se termina de realizar. Cultura organizativa: dependerá del contexto social y ambiental que haya para no ser excesivamente normalizados y jerarquizados.
 
-## **Cuestión de proyectos predicativa**
-
-
 ## **Crisis del software**
 Problema identificado en 1968, en la primera conferencia sobre el desarrollo del software.
 Este termino se refiere a los problemas que surgían con el desarrollo de sistemas software, ya que en ese momento, no existía ninguna metodología para el desarrollo del software, lo que provocaba que los proyectos no cumplieran las fechas de entrega, tampoco se adaptaran a los presupuestos y ,ademas, tuvieran problemas de funcionamiento.
+
+## **Cuestión de proyectos predicativa**
+
 
 ## **Estabilidad de los requisitos**
 Dependerán de la planificación que se tengan de producto final
@@ -61,7 +61,6 @@ Dependiendo del tipo de proyecto, el orden de realización será mas rígido o m
 Software Engineering Body of Knowledge (SWEBOK)
 Documento creado por "Software Engineering Coordinating Committee". Es la guía que define el área de conocimiento que comprende la ingeniería del software.
 Actualmente se utiliza la ultima version, SWEBOK V3. Se puede conseguir una copia a traves de la [IEEE Computer Society](https://www.computer.org/web/swebok/v3)
-
 
 ## **Universalidad**
 Característica en la que todos los proyectos tienen un esqueleto con patrones comunes que se podrán utilizar en cualquier tipo de proyecto
