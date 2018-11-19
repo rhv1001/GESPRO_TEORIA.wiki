@@ -4,19 +4,12 @@ No superar 300 palabras
 # Glosario de términos
 
 * [Universalidad]()
-
 * [Carácter Predictivo]()
-
 * [Prioridad del Negocio]()
-
 * [Estabilidad de los requisitos]()
-
 * [Rigidez del producto]()
-
 * [Coste prototipado]()
-
 * [Criticidad del sistema]()
-
 * [Entorno de desarrollo]()
 
 
