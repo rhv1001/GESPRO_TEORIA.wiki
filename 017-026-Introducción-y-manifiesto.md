@@ -8,7 +8,7 @@ No superar 300 palabras
 * [Crisis del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#crisis-del-software)
 * [Ingeniería del software](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ingenier%C3%ADa-del-software)
 * [SWEBOK](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#swebok)
-* [Cuestión de proyectos predicativa](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#cuesti%C3%B3n-de-proyectos-predicativa)
+* [Gestión de proyectos predictiva](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#cgesti%C3%B3n-de-proyectos-predictiva)
 * [Manifiesto ágil](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#manifiesto-%C3%A1gil)
 * [Producción basada en procesos](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#producci%C3%B3n-basada-en-procesos)
 * [Factores de producción](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#factores-de-producci%C3%B3n)
