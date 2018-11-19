@@ -27,4 +27,4 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 Añade 1 a 5 preguntas de texto abierto
 
 # Enlaces de interés de la página 
-Agile Alliance
+LIBRO: SCRUM Manager gestión de proyectos
