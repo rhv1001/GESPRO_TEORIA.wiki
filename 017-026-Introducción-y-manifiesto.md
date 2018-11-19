@@ -19,7 +19,7 @@ No superar 300 palabras
 # Diagrama conceptual
 **Sergio y Alejandro**
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
-NOTAS:
+RELACIONES:
 Ing del software -> SWEBOK
 
 # Preguntas de comprensión
