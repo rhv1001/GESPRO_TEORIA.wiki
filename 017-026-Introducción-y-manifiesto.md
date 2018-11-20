@@ -19,8 +19,11 @@ Tras la acuñación del término ingeniería del software, la mayoría de los pr
 
 
 # Diagrama conceptual
-**Sergio y Alejandro**
-Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+
+![](https://raw.githubusercontent.com/rhv1001/GESPRO_TEORIA/master/resources/017%20026%20Introducci%C3%B3n%20y%20manifiesto/017%20026%20Introducci%C3%B3n%20y%20manifiesto.PNG)
+
+Diagrama en [/rhv1001/GESPRO_TEORIA/tree/master/resources/017 026 Introducción y manifiesto](https://github.com/rhv1001/GESPRO_TEORIA/tree/master/resources/017%20026%20Introducci%C3%B3n%20y%20manifiesto)
+
 RELACIONES:
 Ing del software -> SWEBOK
 
