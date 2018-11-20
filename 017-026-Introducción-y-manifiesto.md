@@ -1,7 +1,10 @@
 
 # Resumen de contenidos
-En 1968 se identifica la crisis del software, que se produce por la rápida evolución del hardware y la falta de métodos para crear software, lo que provoca software malo, con fallos y entregado fuera de plazo. Para intentar solucionar este problema se acuño el termino ingeniería del software, lo que pretendía conseguir que se siguieran ciertas prácticas a la hora de crear software. La guía para la ingeniería del software se puede encontrar en el SWEBOK.
-Tras la acuñación del término ingeniería del software, la mayoría de los proyectos software usaban la gestión de proyectos predictiva que consiste en planificar todo antes de empezar el proyecto. Tras un tiempo, se vio que esta forma de trabajo no era valida para todos los proyectos. Esto dio lugar al manifiesto ágil, cuatro postulados que resumen los principios en los que se basan los métodos ágiles.
+En 1968 se identifica **la crisis del software**, que se produce por la rápida evolución del hardware y la falta de métodos para crear software, lo que provoca software malo, con fallos y entregado fuera de plazo. Para intentar solucionar este problema se acuño el termino **ingeniería del software**, lo que pretendía conseguir que se siguieran ciertas prácticas a la hora de crear software. 
+
+<i>La guía para la ingeniería del software se puede encontrar en el **SWEBOK**.</i>
+
+Tras la acuñación del término ingeniería del software, la mayoría de los proyectos software usaban la **gestión de proyectos predictiva** que consiste en planificar todo antes de empezar el proyecto. Tras un tiempo, se vio que esta forma de trabajo no era valida para todos los proyectos. Esto dio lugar al **manifiesto ágil**, cuatro postulados que resumen los principios en los que se basan los **métodos ágiles**.
 
 
 # Glosario de términos
