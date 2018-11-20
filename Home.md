@@ -1,6 +1,6 @@
 Somos el **equipo de trabajo C** de la Universidad de Burgos del Grado de Ingeniería Informática
 
-![Yes](https://raw.githubusercontent.com/rhv1001/GESPRO_TEORIA/master/imagenes/imagen%20grupo.jpeg)
+![Yes](https://raw.githubusercontent.com/rhv1001/GESPRO_TEORIA/master/resources/imagen%20grupo.jpeg)
 
 *  `Aleix Rodriguez Silanes (Jefe de grupo) @ars1004`
 *  `Sergio Santamaría Riocerezo @ssr1002`
