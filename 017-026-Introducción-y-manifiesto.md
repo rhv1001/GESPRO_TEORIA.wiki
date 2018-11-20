@@ -24,8 +24,6 @@ Tras la acuñación del término ingeniería del software, la mayoría de los pr
 
 Diagrama en [/rhv1001/GESPRO_TEORIA/tree/master/resources/017 026 Introducción y manifiesto](https://github.com/rhv1001/GESPRO_TEORIA/tree/master/resources/017%20026%20Introducci%C3%B3n%20y%20manifiesto)
 
-RELACIONES:
-Ing del software -> SWEBOK
 
 # Preguntas de comprensión
 **Aleix**
