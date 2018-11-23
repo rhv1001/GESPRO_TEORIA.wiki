@@ -26,5 +26,11 @@ Diagrama en [/rhv1001/GESPRO_TEORIA/tree/master/resources/017 026 Introducción 
 
 
 # Preguntas de comprensión
-**Aleix**
-Añade 1 a 5 preguntas de texto abierto
+**¿Cuáles fueron las causas de la crisis del software?**
+Las causas fueron la mayor necesidad de software (debido al crecimiento exponencial del hardware) y relativamente mala calidad del software (la mayoría de software contenía fallos y se entregaba tarde).
+
+**¿Qué es el SWEBOK?**
+El SWEBOK es un documento que define las áreas de conocimiento que comprenden la ingeniería del software.
+
+**¿Por qué aparece la gestión ágil de proyectos?**
+La gestión ágil de proyectos aparece para solucionar alguno de los problemas que tiene la gestión clásica a la hora de gestionar proyectos con mucha incertidumbre, es decir, proyectos que pueden cambiar bastante en poco tiempo.
