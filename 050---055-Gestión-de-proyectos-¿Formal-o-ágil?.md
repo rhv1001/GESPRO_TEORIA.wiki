@@ -1,8 +1,8 @@
 # Resumen de contenidos
-Hay dos tipos de términos para referirnos a los dos modelos de gestión de proyectos,los cuales son** formal**(Predictiva) o **Ágil**(Adaptable).
+Hay dos tipos de términos para referirnos a los dos modelos de gestión de proyectos,los cuales son **Formal**(Predictiva) o **Ágil**(Adaptable).
 La gestión de proyectos predictiva tiene unas características específicas.
-Mientras;la ágil surge a partir de cuestionar la validez de las premisas de la gestión formal.
-No hay una gestión que sea mejor que otra si no que se debe elegir el modelo teniendo en cuenta las características de la organización.
+Mientras,la ágil surge a partir de cuestionar la validez de las premisas de la gestión formal.
+No hay una gestión que sea mejor que otra si no,que se debe tener en cuenta las características relevantes del proyecto y las características relevantes de la organización.
 
 # Glosario de términos
 
