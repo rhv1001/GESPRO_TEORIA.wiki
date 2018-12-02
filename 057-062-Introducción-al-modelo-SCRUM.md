@@ -6,12 +6,12 @@ En SCRUM se realizan **entregas del parciales del producto** regularmente al int
 Al inicio de cada interacción, se hace una reunión de selección de requisitos y otra para planificar la iteración, cada una dura aproximadamente 2 horas. Durante la iteración, se realizan pequeñas **reuniones diarias** donde cada equipo revisa el trabajo del día anterior y planifica el día. Al final de la iteración, se realizan 2 reuniones de revisión y retrospectiva, cada una durando aproximadamente 1,5 horas. Estas iteraciones son la base del **modelo ágil**.
 
 
-Glosario de términos
+# Glosario de términos
 * SCRUM
-* entregas del parciales del producto
-* construcción incremental
-* reuniones diarias
-* modelo ágil
+* Entregas del parciales del producto
+* Construcción incremental
+* Reuniones diarias
+* Modelo ágil
 
 Diagrama conceptual
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
