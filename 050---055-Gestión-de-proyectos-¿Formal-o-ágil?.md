@@ -19,10 +19,11 @@ No hay una gestión que sea mejor que otra si no,que se debe tener en cuenta las
 
 
 # Diagrama conceptual
-Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 **Ana**
 # Preguntas de comprensión
-Añade 1 a 5 preguntas de texto abierto
+**¿Cuando utilizar el método ágil o el método clásico?**
+Se debe tener el cuenta no solo las características del proyecto a realizar, también las características de la empresa que lo va a realizar y si son compatibles con un método de desarrollo ágil.
 
 # Enlaces de interés de la página 
 LIBRO: SCRUM Manager gestión de proyectos
