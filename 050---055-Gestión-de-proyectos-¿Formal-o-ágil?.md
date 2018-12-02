@@ -2,9 +2,9 @@
 Hay dos tipos de términos para referirnos a los dos modelos de gestión de proyectos,los cuales son **Formal**(Predictiva) o **Ágil**(Adaptable).
 
 La gestión de proyectos predictiva tiene unas características específicas.
-Mientras,la ágil surge a partir de cuestionar la validez de las premisas de la gestión formal.
+Mientras, la ágil surge a partir de cuestionar la validez de las premisas de la gestión formal.
 
-No hay una gestión que sea mejor que otra si no,que se debe tener en cuenta las características relevantes del proyecto y las características relevantes de la organización.
+No hay una gestión que sea mejor que otra si no, que se debe tener en cuenta las características relevantes del proyecto y las características relevantes de la organización.
 
 # Glosario de términos
 
@@ -23,7 +23,7 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 **Ana**
 # Preguntas de comprensión
 **¿Cuando utilizar el método ágil o el método clásico?**
-Se debe tener el cuenta no solo las características del proyecto a realizar, también las características de la empresa que lo va a realizar y si son compatibles con un método de desarrollo ágil.
+Se debe tener el cuenta no solo las características del proyecto a realizar, también las características de la empresa que lo va a realizar y si son compatibles con un método de desarrollo ágil. No todo los grupos de trabajo son compatibles con el método ágil, uno de los aspectos principales es el tamaño, cuanto mayor gente participe en el proyecto, mas complicado es utilizar un desarrollo ágil.
 
 # Enlaces de interés de la página 
 LIBRO: SCRUM Manager gestión de proyectos
