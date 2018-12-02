@@ -3,11 +3,15 @@
 
 En SCRUM se realizan **entregas del parciales del producto** regularmente al interesado para obtener retroalimentación o corregir requisitos mal interpretados, esto significa que SCRUM es un modelo de **construcción incremental** basado en iteraciones y revisiones.
 
-Al inicio de cada interacción, se hace una reunión de selección de requisitos y otra para planificar la iteración, cada una dura aproximadamente 2 horas. Durante la iteración, se realizan **pequeñas reuniones diarias** donde cada equipo revisa el trabajo del día anterior y planifica el día. Al final de la iteración, se realizan 2 reuniones de revisión y retrospectiva, cada una durando aproximadamente 1,5 horas. Estas iteraciones son la base del **modelo ágil**.
+Al inicio de cada interacción, se hace una reunión de selección de requisitos y otra para planificar la iteración, cada una dura aproximadamente 2 horas. Durante la iteración, se realizan pequeñas **reuniones diarias** donde cada equipo revisa el trabajo del día anterior y planifica el día. Al final de la iteración, se realizan 2 reuniones de revisión y retrospectiva, cada una durando aproximadamente 1,5 horas. Estas iteraciones son la base del **modelo ágil**.
 
 
 Glosario de términos
-De 8 a 15 términos
+* SCRUM
+* entregas del parciales del producto
+* construcción incremental
+* reuniones diarias
+* modelo ágil
 
 Diagrama conceptual
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
