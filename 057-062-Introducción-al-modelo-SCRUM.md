@@ -7,11 +7,11 @@ Al inicio de cada interacción, se hace una reunión de selección de requisitos
 
 
 # Glosario de términos
-* SCRUM
-* Entregas del parciales del producto
-* Construcción incremental
-* Reuniones diarias
-* Modelo ágil
+* [SCRUM](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#scrum)
+* [Entregas del parciales del producto] (https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#entregas-del-parciales-del-producto)
+* [Construcción incremental] (https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#construcci%C3%B3n-incremental)
+* [Reuniones diarias] (https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#reuniones-diarias)
+* [Modelo ágil] (https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#modelo-%C3%A1gil)
 
 Diagrama conceptual
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
