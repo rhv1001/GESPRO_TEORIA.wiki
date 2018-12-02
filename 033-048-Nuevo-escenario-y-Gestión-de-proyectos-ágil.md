@@ -1,8 +1,22 @@
 # Resumen de contenidos
+Escenario de desarrollo en los 80
 
-No superar 300 palabras
-**Gonzalo**
+En los 80, el ciclo de vida de los proyectos era en cascada.
+La gestión de proyectos desarrolla modelos en una estructura de tipo matricial, para facilitar la comunicación y coordinación entre equipos. El producto emerge de la interacción constante de un equipo, multidisciplinario que trabaja conjuntamente desde el principio hasta el final.
 
+Campos de scrum vs. Modelo clásico de desarrollo
+
+Los principales contrastes entre desarrollo tradicional y ágil, en el desarrollo ágil:
+Se utiliza un equipo único, formado por personas que cubren las disciplinas necesarias para el trabajo.
+Las fases pasan a ser tareas que se ejecutan cuando se necesitan. Las tareas se pueden realizar en cualquier momento, de forma simultánea.
+No se espera a tener requisitos detallados para comenzar el análisis, ni a tener este para pasar a la codificación.
+Empiezan a trabajar sin conocer detalladamente cómo será el producto final.
+
+Características de scrum:
+Se proporciona la meta a la que hay que llegar, no el plan detallado del producto
+No existen roles de gestión ni pautas de asignación de tareas. Para lograr auto-organización se debe cumplir, la autonomía, auto-superación y auto-enriquecimiento.
+Se establecen puntos de control para evitar ambigüedad, inestabilidad y tensión.
+Todos los miembros del equipo aportan y aprenden del resto del grupo, de las investigaciones y de la experiencia del desarrollo.
 # Glosario de términos
 
 * [Ciclo de vida secuencial](https://github.com/rhv1001/GESPRO_TEORIA/wiki/Glosario-de-t%C3%A9rminos#ciclo-de-vida-secuencial)
