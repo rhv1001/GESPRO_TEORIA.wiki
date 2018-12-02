@@ -35,11 +35,15 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 
 -**¿Cuáles son las principales características de la gestión predictiva?**
 + gestionar la ejecución para cumplir con el tiempo limite inicial, división del trabajo, desarrollo en fases, desarrollo basado en procesos.
+
 -**¿Qué tipos de solapamiento observaron Takeuchi y Nonata?**
 + El solapamiento tipo "sashimi" y el tipo "Rugby"
+
 -**¿Cuáles son las características del campo de scrum?**
 + La incertidumbre, el control sutil, la auto-organización, la difusión del conocimiento y fases de desarrollo solapadas.
+
 -**¿Qué formato de desarrollo predominaba antes de los años 80?**
 +El modelo clásico de desarrollo.
+
 -**¿Cuál es la primera fase de un proyecto en la gestión clásica ?¿Y en scrum?**
 + En la metodología tradicional la primera fase es el análisis de requisitos, en la metodología scrum las fases se superponen en forma de tareas y se van realizando cuando son necesarias.
