@@ -19,6 +19,9 @@ Facilita la gestión del desarrollo del proyecto.
 Asume que los requerimientos y especificaciones están definidos correctamente.
 Al aplicar el modelo a proyectos reales, es muy raro que los proyectos sigan el flujo secuencial, causando al momento de hacer cambios al proyecto, confusiones en el equipo de trabajo que actúa y costes adicionales.
 
+## **Construcción incremental**
+La construcción incremental consiste en crear un producto inicial al que se van añadiendo, modificando o eliminando funcionalidades en cada iteración.
+
 ## **Coste prototipado**
 El prototipado es muy importante, debido a que es una forma de ver lo que estas realizando y su evolución. Se puede hacer, cuando se sabe con detalle el resultado final sin necesidad de hacer pruebas o cuando es un trabajo amplio y vas realizando prototipos poco a poco.
 
@@ -35,6 +38,9 @@ Dependerán de la planificación que se tengan de producto final
 ## **Entorno de desarrollo**
 Se refiere al entorno de desarrollo basado en un proceso adecuado para la gestión predictiva y desarrollo basados en las personas para modelos de gestión ágil.
 
+## **Entregas del parciales del producto**
+El incremento o entrega parcial del producto es un producto (que puede no tener todas las funcionalidades) que se entrega al cliente al final de cada sprint.
+
 ## **Factores de producción**
 Los factores de producción son los bienes o servicios que se utilizan para producir otros bienes o servicios. Existen cuatro tipos de factores de producción: **tierra** (recursos naturales que pueden ser utilizados en el proceso productivo), **trabajo** (horas de tiempo que las personas dedican a la producción), **capital** (bienes durables que son utilizados para fabricar otros bienes o servicios) y **tecnología** (conjunto de conocimientos y técnicas que permiten a las personas solucionar problemas.
 
@@ -48,14 +54,23 @@ Es una disciplina que va a englobar un conjunto de métodos, herramientas y téc
 ## **Manifiesto ágil**
 El Manifiesto por el Desarrollo Ágil de Software se creó en 2001, donde diecisiete críticos de los modelos de mejora del desarrollo de software basados en procesos, convocados por Kent Beck, se reunieron en Utah para tratar sobre técnicas y procesos para desarrollar software. Se acuñó el término “Métodos Ágiles” para definir a los métodos que estaban surgiendo como alternativa a las metodologías formales a las que consideraban “pesadas” y rígidas por su carácter normativo y fuerte dependencia de planificaciones detalladas previas al desarrollo.
 
+## **Modelo ágil**
+Es un modelo cuyos objetivos son dar el mayor valor posible al producto, la reducción del tiempo de salida al mercado, agilidad, flexibilidad y resultados fiables. Los modelos ágiles se diferencian de los clásicos en que los modelos ágiles desarrollan partes pequeñas del producto en cortos plazos de tiempo para así poder adaptarse a los posibles cambios, en vez de planificarlo todo antes de empezar.
+
 ## **Prioridad del Negocio**
 Es el aspecto mas importante que se debe de considerar, dependiendo del tipo de proyecto serán diferentes.
 
 ## **Producción basada en procesos**
 La producción basada en procesos posibilita la realización de un análisis para el perfeccionamiento de estas actividades y la mejora de la competitividad.
 
+## **Reuniones diarias**
+Reuniones realizadas en SCRUM para controlar el proyecto. Estas reuniones también se conocen como seguimiento del sprint y son breves reuniones en las que se habla de el trabajo que realizó el día anterior, el que tiene previsto realizar y cosas que puede necesitar o impedimentos que deben suprimirse para realizar el trabajo. Con esta información se puede actualizar el tiempo pendiente de las tareas de la pila del sprint y el gráfico brun-down.
+
 ## **Rigidez del producto**
 Dependiendo del tipo de proyecto, el orden de realización será mas rígido o menos rígido.
+
+## **SCRUM**
+Metodología ágil de desarrollo de proyectos aplicada por primera vez en 1993 por Jeff Sutherland. Esta metodología se basa en adaptación a las circunstancias de la evolución del proyecto. Por ser un método ágil es un modo de desarrollo adaptable, antes que predictivo, está orientado a las personas, más que a los procesos y emplea el modelo de construcción incremental basado en iteraciones y revisiones. 
 
 ## **SWEBOK**
 Software Engineering Body of Knowledge (SWEBOK)
